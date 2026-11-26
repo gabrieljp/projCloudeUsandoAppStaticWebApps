@@ -3,7 +3,7 @@
     <div class="ui inverted vertical masthead center aligned segment">
       <div class="ui text container">
         <h1 class="ui inverted header"> Aplicação Todo List com Vue.js 3</h1>
-        <h2 class="ui inverted header">Administre suas tarefas
+        <h2 class="ui inverted header">Faça suas tarefas
           <div class="sub header">Cloud Advocate em JavaScript/Node.js & TypeScript @ Microsoft</div>
         </h2>
         <h3 class="ui inverted header">João Pessoa/PB</h3>
