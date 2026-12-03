@@ -1,9 +1,9 @@
 // @ts-nocheck
 /**
  * Arquivo: main.js
- * Data: 22/06/2020
+ * Data: 03/12/2026
  * Descrição: arquivo responsável por lidar com toda a lógica de execução da app.
- * Author: Glaucia Lemos
+ * Autores: Gabriel e Everton
  */
 import Vue from 'vue';
 import router from './router/index';

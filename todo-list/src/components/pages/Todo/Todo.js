@@ -1,9 +1,9 @@
 /**
  *
  * Arquivo: src/components/pages/Todo/Todo.js
- * Data: 22/06/2020
+ * Data: 03/12/2026
  * Descrição: arquivo responsável por lidar com a lógica inerente ao componente 'Todo'.
- * Autora: Glaucia Lemos
+ * Autores: Gabriel e Everton
  *
  */
 

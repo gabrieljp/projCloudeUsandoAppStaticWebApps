@@ -2,9 +2,9 @@
 /**
  *
  * Arquivo: src/components/pages/TodoList/TodoList.js
- * Data: 22/06/2020
+ * Data: 03/12/2026
  * Descrição: arquivo responsável por lidar com a lógica inerente ao componente 'TodoList'
- * Autora: Glaucia Lemos
+ * Autores: Gabriel e Everton
  *
  */
 import sweetAlert from 'sweetalert';
